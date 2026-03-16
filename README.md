@@ -4,9 +4,25 @@ A Wear OS watch face showing watch and phone battery levels, weather and heart r
 
 This repository includes Node‑based helper scripts to **build** and **extract** Watch Face Studio project files.
 
+## Installing
+
+This section describes how to install the Dueling Batteries Watch Face to a Wear OS Watch.
+
+1. Download the `.apk` file from the [Releases](https://github.com/aboe026/dueling-batteries/releases) page to your smartphone.
+1. Install [Phone Battery Complication](https://play.google.com/store/apps/details?id=com.weartools.phonebattcomp&hl=en_US) on your smartphone and watch.
+1. Install [Wear Installer 2](https://play.google.com/store/apps/details?id=org.freepoc.wearinstaller2&hl=en_US) on your smartphone.
+1. Using the `Wear Installer 2` app, go through steps to send the `.apk` file to the watch.
+1. The Dueling Batteries watch face should now show as an option as a watch face.
+1. Select Dueling Batteries to be your watch face.
+1. Configure the Dueling Batteries watch face to use the Phone Battery Complication to diplay the Phone battery.
+
+## Development
+
+The following section describes how to develop changes to the Dueling Batteries Watch Face.
+
 ---
 
-## 📂 Project Structure
+### 📂 Project Structure
 
 ```
 /  # repository root
@@ -17,14 +33,24 @@ This repository includes Node‑based helper scripts to **build** and **extract*
 
 ---
 
-## Requirements
+### Requirements
 
 - [Node.js](https://nodejs.org)
 - [npm](https://www.npmjs.com/) (bundled with Node)
 
 ---
 
-## 🚀 Build Workflow
+### Install Dependencies
+
+From the repo root:
+
+```
+npm install
+```
+
+---
+
+### 🚀 Build Workflow
 
 From the repo root:
 
@@ -44,7 +70,7 @@ You can then open the generated `.wfs` file in
 
 ---
 
-## 🔄 Extract Workflow
+### 🔄 Extract Workflow
 
 From the repo root:
 
